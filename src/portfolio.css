@@ -263,9 +263,6 @@ h1,h2,.brand-mark,.portrait-caption strong,.stat strong{font-family:var(--serif)
 .calendar-card-heading img{display:block;width:96px;height:64px;flex:0 0 96px;object-fit:cover;border:1px solid #dfe4d9;border-radius:7px}
 .appointment-card input{width:100%;min-height:48px;padding:10px 12px;border:1px solid #cfd8ce;border-radius:4px;background:#fff;color:var(--ink);font:14px var(--sans);accent-color:#267357}
 .calendar{position:relative;isolation:isolate;overflow:hidden;border:1px solid #dce5dc;border-radius:8px;padding:0;background:#fff}
-.calendar:before{position:absolute;z-index:2;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--calendar-glow-angle,0deg),transparent 0 68%,#ffc928 76%,#fff5b0 80%,#ffc928 84%,transparent 93%);content:"";pointer-events:none;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;animation:calendarGlow 4s linear infinite}
-@property --calendar-glow-angle{syntax:"<angle>";inherits:false;initial-value:0deg}
-@keyframes calendarGlow{to{--calendar-glow-angle:360deg}}
 .calendar-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:0;padding:8px 10px;background:#164f3b}
 .calendar-head strong{font:500 18px var(--serif);color:#fffefa}
 .calendar-head button{width:28px;height:28px;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:rgba(255,255,255,.1);color:#fffefa;font-size:20px;cursor:pointer;line-height:1}
@@ -382,10 +379,6 @@ h1,h2,.brand-mark,.portrait-caption strong,.stat strong{font-family:var(--serif)
 .gl-cta{margin-top:auto;font-weight:600;font-size:14px;color:var(--green)}
 @media(max-width:520px){.gl-card{flex-basis:260px}}
 @media(prefers-reduced-motion:reduce){.gl-track{animation:none}.gl-track-wrap{overflow-x:auto}}
-@media(prefers-reduced-motion:reduce){.calendar:before{animation:none}}
-
-
-
 .sector-image.sector-logo{display:grid;place-items:center;background:#edf2e8;color:var(--green)}
 .sector-image.sector-logo svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .sector:nth-child(1) .sector-logo{background:#e8efff;color:#315fc2}
