@@ -1,0 +1,126 @@
+#sectors .sector {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+}
+
+#sectors .sector-copy {
+  padding: 0 2px;
+  background: transparent;
+  box-shadow: none;
+}
+
+#sectors .sector-copy b {
+  display: block;
+  color: var(--green);
+  font: 500 22px/1.2 var(--serif);
+}
+
+#sectors .sector-copy small {
+  display: block;
+  margin-top: 5px;
+  color: #849087;
+  font-size: 9px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+#sectors .sector-banner {
+  position: relative;
+  display: flex;
+  min-height: 132px;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 15px 20px;
+  border: 1px solid #e3e7dd;
+  background: var(--white);
+}
+
+#sectors .sector-banner:before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  background-position: center;
+  background-size: cover;
+  transition: transform .35s ease;
+}
+
+#sectors .sector:nth-child(1) .sector-banner:before {
+  background-image: url("/assets/sectors/healthcare.jpg");
+}
+
+#sectors .sector:nth-child(2) .sector-banner:before {
+  background-image: url("/assets/sectors/agriculture.jpg");
+}
+
+#sectors .sector:nth-child(3) .sector-banner:before {
+  background-image: url("/assets/sectors/food.jpg");
+}
+
+#sectors .sector:nth-child(4) .sector-banner:before {
+  background-image: url("/assets/sectors/cosmetics.jpg");
+}
+
+#sectors .sector:hover .sector-banner:before {
+  transform: scale(1.04);
+}
+
+#sectors .sector-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+#sectors .sector-banner .arrow {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  flex: 0 0 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fffefa;
+  color: var(--gold);
+  box-shadow: 0 3px 10px rgba(18,43,32,.12);
+}
+
+#sectors .sector-image.sector-logo {
+  width: 72px;
+  height: 72px;
+  overflow: hidden;
+  padding: 0;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 5px 16px rgba(18,43,32,.2);
+}
+
+#sectors .sector-image.sector-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+@media (max-width: 520px) {
+  #sectors .sector-copy b {
+    font-size: 19px;
+  }
+
+  #sectors .sector-banner {
+    min-height: 116px;
+    padding: 12px;
+  }
+
+  #sectors .sector-image.sector-logo {
+    width: 58px;
+    height: 58px;
+  }
+}

@@ -1,0 +1,35 @@
+.topbar {
+  gap: 20px;
+}
+
+@media (max-width: 850px) {
+  .topbar {
+    height: auto;
+    min-height: 76px;
+    flex-wrap: wrap;
+    padding-block: 10px;
+  }
+
+  .nav {
+    margin-left: auto;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+
+  .topbar .nav a:nth-child(2),
+  .topbar .nav a:nth-child(3) {
+    display: inline;
+  }
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    align-items: flex-start;
+  }
+
+  .nav {
+    flex-basis: 100%;
+    justify-content: flex-start;
+  }
+}

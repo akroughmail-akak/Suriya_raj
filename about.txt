@@ -1,0 +1,97 @@
+DR. S. P. SURIYARAJ PORTFOLIO APPLICATION
+=========================================
+
+OVERVIEW
+--------
+This is a responsive portfolio website for Dr. S. P. Suriyaraj. It presents
+his research, startup mentoring, product development, intellectual property,
+professional team, and appointment/contact information.
+
+TECHNOLOGY
+----------
+- React 19 renders the application UI.
+- Vite provides the development server and multi-page production build.
+- The site uses JavaScript, CSS, and static assets; no backend or database is
+  required to build or serve the current application.
+- The homepage HTML template is imported into React as a raw source fragment
+  and bundled by Vite. It is not a separate legacy page at runtime.
+
+PAGES
+-----
+The homepage is available at / and includes:
+- Introductory profile and portrait, with links to portfolio sections.
+- Portfolio-at-a-glance counters for startup support, publications, products,
+  funds raised, patents, and years of experience, ordered by startup support,
+  products, funds raised, patents, publications, and experience. Each metric
+  has a distinct gradient card and a related inline SVG icon.
+- Focused-sector cards for healthcare and life sciences, agriculture, food and
+  nutraceuticals, and cosmetics and personal care.
+- Professional summary and the ecosystem infographic.
+- Startup Support lists for Live and Graduated companies.
+- Glimpses cards linking to LinkedIn, Instagram, and YouTube content.
+- An interactive appointment calendar. Visitors can change months and select
+  a future date, then enter their name, age, and appointment purpose before
+  opening WhatsApp with a personalized, pre-filled request.
+- A Contact section after the appointment calendar, with LinkedIn and WhatsApp
+  links.
+
+The five standalone content pages are:
+- /products.html - products and research translation.
+- /patents.html - 7 patent entries with granted or published status.
+- /technical-infrastructure.html - technical facilities and infrastructure.
+- /team-research-people.html - research lead, 3 staff members, and 7 interns.
+- /publications.html - 28 publication entries.
+
+Navigation links provide Home, Team & Research People, Patents, Publications,
+and Contact. The standalone page links open in a new tab and use
+noopener/noreferrer to prevent the new tab from controlling its opener.
+
+DESIGN AND INTERACTIONS
+-----------------------
+- Responsive layouts for desktop, tablet, and mobile screens.
+- A consistent editorial style with serif headings, green and gold accents,
+  cards, shadows, and page-specific color treatments.
+- Count-up animation for the homepage portfolio metrics.
+- Animated company and glimpse content tracks where present.
+- Date selection and month navigation in the appointment calendar, followed by
+  required requester details and a personalized WhatsApp greeting.
+- Profile photos for the team, including closer crops for Akshay Kumaran and
+  Rathnadeepa.
+- The appointment calendar incorporates the supplied calendar illustration
+  at public/assets/calender.png and uses a matching green-and-gold design.
+
+PROJECT STRUCTURE
+-----------------
+- index.html and the five page HTML entry files are Vite entrypoints.
+- src/main.jsx and src/App.jsx mount the React homepage.
+- src/portfolioMarkup.html contains the homepage template.
+- src/portfolioScripts.js contains homepage interactions that operate on that
+  template, including calendar, marquee, and modal behavior.
+- src/portfolio.css, src/professional-summary.css, and
+  src/sector-and-metrics.css style the homepage.
+- src/ContentPage.jsx renders the shared standalone-page layout and content.
+- src/contentPageData.js contains page navigation, patent/publication data,
+  and team profile data.
+- src/content-pages.css styles the standalone pages.
+- src/site-navigation.css provides shared navigation styling.
+- public/assets contains the portrait, ecosystem artwork, calendar image,
+  sector images, and profile photos.
+- vite.config.js configures all six HTML entrypoints for production builds.
+
+RUNNING AND BUILDING
+--------------------
+Requirements: Node.js and npm.
+
+From the app directory:
+- npm install       Install project dependencies.
+- npm run dev       Start the local Vite development server.
+- npm run build     Create the production build in dist/.
+- npm run preview   Preview the production build locally.
+
+DEPLOYMENT
+----------
+Deploy the complete dist/ directory to a static web host. It contains the
+homepage, all five standalone pages, and their bundled assets. The configured
+page and asset URLs assume the application is hosted at the domain root. If
+hosting under a subdirectory, configure Vite's base path and update root-based
+page and asset links accordingly.
