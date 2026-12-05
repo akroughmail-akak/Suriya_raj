@@ -12,18 +12,14 @@
 
 #about .summary-two-column > .summary-content {
   padding: clamp(22px,3vw,40px);
-  background-color: #3e2518;
-  background-image: url("/assets/summary-wood.png");
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
+  background: #fffefa;
 }
 
 #about .summary-content > .kicker,
 #about .summary-content h2,
 #about .summary-content .full-summary li {
-  color: #fff !important;
-  text-shadow: 0 1px 3px rgba(0,0,0,.65);
+  color: #26352e;
+  text-shadow: none;
 }
 
 #about .summary-content .full-summary li {
@@ -31,8 +27,8 @@
 }
 
 #about .summary-content h2 {
-  color: #fff !important;
-  text-shadow: 0 1px 3px rgba(0,0,0,.65);
+  color: #59665f !important;
+  text-shadow: none;
 }
 
 #about .summary-visual {
@@ -72,23 +68,11 @@
   isolation: isolate;
   overflow: hidden;
   padding-block: 40px;
-  background:
-    radial-gradient(circle at 8% 12%, rgba(198,155,88,.18), transparent 30%),
-    radial-gradient(circle at 95% 88%, rgba(77,139,104,.2), transparent 33%),
-    linear-gradient(135deg, #102d26, #173f32 58%, #102b25);
+  background: #f5f3ed;
 }
 
 #about.summary::before {
-  position: absolute;
-  z-index: -1;
-  top: -280px;
-  right: -170px;
-  width: 580px;
-  height: 580px;
-  border: 1px solid rgba(255,255,255,.09);
-  border-radius: 50%;
-  box-shadow: 0 0 0 36px rgba(255,255,255,.025), 0 0 0 72px rgba(255,255,255,.02);
-  content: "";
+  display: none;
 }
 
 #about .summary-two-column {
@@ -101,16 +85,15 @@
 
 #about .summary-two-column > .summary-content {
   padding: clamp(22px,3vw,38px);
-  border: 1px solid rgba(255,255,255,.15);
+  border: 1px solid #deded5;
   border-radius: 22px;
-  background: linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.035));
-  box-shadow: 0 24px 60px rgba(0,0,0,.18);
-  backdrop-filter: blur(10px);
+  background: #fffefa;
+  box-shadow: 0 18px 45px rgba(24,35,30,.10);
 }
 
 #about .summary-content > .kicker {
   margin-bottom: 10px !important;
-  color: #fff !important;
+  color: #1d3328 !important;
   font-family: var(--serif) !important;
   font-size: clamp(32px,4vw,48px) !important;
   font-weight: 500 !important;
@@ -122,7 +105,7 @@
 #about .summary-content h2 {
   max-width: 620px;
   margin: 0;
-  color: rgba(255,255,255,.82) !important;
+  color: #59665f !important;
   font-size: clamp(16px,1.55vw,20px) !important;
   font-weight: 400 !important;
   line-height: 1.35 !important;
@@ -142,10 +125,10 @@
   gap: 12px;
   min-width: 0;
   padding: 17px 15px;
-  border: 1px solid rgba(255,255,255,.11);
+  border: 1px solid #e2e3db;
   border-radius: 13px;
-  background: rgba(8,28,23,.32);
-  color: #fff !important;
+  background: #f8f8f3;
+  color: #26352e !important;
   font-size: 12px !important;
   line-height: 1.55;
 }
@@ -159,23 +142,23 @@
   width: 30px;
   height: 30px;
   place-items: center;
-  border: 1px solid rgba(228,196,127,.55);
+  border: 1px solid #d7c899;
   border-radius: 9px;
-  background: rgba(228,196,127,.12);
-  color: #efd99f;
+  background: #f1ecd9;
+  color: #6f6138;
   font-size: 10px;
   font-weight: 800;
 }
 
 #about .summary-point h3 {
   margin: 2px 0 7px;
-  color: #f0d99c;
+  color: #2f4037;
   font: 700 14px/1.3 var(--sans);
 }
 
 #about .summary-point p {
   margin: 0;
-  color: rgba(255,255,255,.78);
+  color: #5c6963;
   font-size: 13px;
   line-height: 1.6;
 }
@@ -188,26 +171,27 @@
   justify-content: center;
   gap: 14px;
   padding: clamp(18px,2.4vw,28px);
-  border: 1px solid rgba(255,255,255,.72);
+  border: 1px solid #deded5;
   border-radius: 22px;
-  background: linear-gradient(145deg,#fffefa,#edf3eb);
-  box-shadow: 0 24px 60px rgba(0,0,0,.2);
+  background: #fffefa;
+  box-shadow: 0 18px 45px rgba(24,35,30,.10);
 }
 
 #about .ecosystem-heading span {
   display: block;
-  color: #668271;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: .17em;
-  text-transform: uppercase;
+  color: #2f4037;
+  font-size: clamp(20px,2.2vw,28px);
+  font-weight: 400;
+  letter-spacing: -.02em;
+  line-height: 1.15;
+  text-transform: none;
 }
 
 #about .ecosystem-heading strong {
   display: block;
   margin-top: 4px;
   color: #183c2d;
-  font: 500 clamp(18px,2vw,24px)/1.2 var(--serif);
+  font: 400 clamp(16px,1.7vw,20px)/1.2 var(--serif);
 }
 
 #about .summary-visual img {

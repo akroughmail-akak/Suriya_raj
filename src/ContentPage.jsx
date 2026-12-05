@@ -5,7 +5,10 @@ function PageHeader({ currentFile }) {
     <header className="wrap topbar">
       <a className="brand" href="/#home">
         <span className="brand-mark">S</span>
-        <span>Dr. SP Suriyaraj, PhD., PDF(IIT Madras)</span>
+        <span>
+          <span className="brand-name">Dr. SP Suriyaraj</span>
+          <span className="brand-credentials">, PhD., PDF(IIT Madras)</span>
+        </span>
       </a>
       <nav aria-label="Main navigation" className="nav">
         {pageNavigation.map(({ label, href, file }) => (
