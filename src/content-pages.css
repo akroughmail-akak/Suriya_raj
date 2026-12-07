@@ -127,27 +127,24 @@
 }
 
 .publication-item {
-  grid-template-columns: 38px minmax(0, 1fr);
+  grid-template-columns: 12px minmax(0, 1fr);
   padding: 20px 24px;
 }
 
 .patent-item {
-  grid-template-columns: 38px minmax(0, 1fr) auto;
+  grid-template-columns: 12px minmax(0, 1fr) auto;
   gap: 12px;
   padding: 16px 18px;
 }
 
-.entry-number {
+.publication-item::before,
+.patent-item::before {
+  content: "•";
   display: grid;
-  width: 34px;
-  height: 34px;
   place-items: center;
-  border: 1px solid #e1d2b7;
-  border-radius: 50%;
-  color: #8d6934;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: .04em;
+  color: var(--green);
+  font-size: 19px;
+  line-height: 1.4;
 }
 
 .publication-item p,
@@ -406,7 +403,7 @@
 
   .publication-item,
   .patent-item {
-    grid-template-columns: 34px minmax(0, 1fr);
+    grid-template-columns: 12px minmax(0, 1fr);
     gap: 12px;
     padding: 16px;
   }

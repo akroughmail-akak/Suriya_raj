@@ -16,7 +16,7 @@ function PageHeader({ currentFile }) {
             aria-current={file === currentFile ? "page" : undefined}
             href={href}
             key={file}
-            target="_blank"
+            target={file === "contact" ? undefined : "_blank"}
             rel="noopener noreferrer"
           >
             {label}
@@ -28,11 +28,6 @@ function PageHeader({ currentFile }) {
 }
 
 function PageHero({ page }) {
-  const statistic =
-    page.kind === "publications" || page.kind === "patents"
-      ? page.entries.length
-      : null;
-
   return (
     <section className="content-hero wrap">
       <div className="content-hero-copy">
@@ -40,12 +35,7 @@ function PageHero({ page }) {
         <h1>{page.title}</h1>
         {page.kind !== "feature" && <p className="content-hero-description">{page.description}</p>}
       </div>
-      {statistic !== null ? (
-        <div className="content-hero-stat" aria-label={`${statistic} entries`}>
-          <strong>{String(statistic).padStart(2, "0")}</strong>
-          <span>{page.kind === "patents" ? "patents" : "publications"}</span>
-        </div>
-      ) : page.kind === "feature" && page.title !== "Products" ? (
+      {page.kind === "feature" && page.title !== "Products" ? (
         <span className="content-hero-mark" aria-hidden="true">SPS</span>
       ) : null}
     </section>
@@ -54,23 +44,21 @@ function PageHero({ page }) {
 
 function CitationList({ entries }) {
   return (
-    <ol className="publication-list">
-      {entries.map((entry, index) => (
+    <ul className="publication-list">
+      {entries.map((entry) => (
         <li className="publication-item" key={entry}>
-          <span className="entry-number">{String(index + 1).padStart(2, "0")}</span>
           <p>{entry}</p>
         </li>
       ))}
-    </ol>
+    </ul>
   );
 }
 
 function PatentList({ entries }) {
   return (
-    <ol className="patent-list">
-      {entries.map((entry, index) => (
+    <ul className="patent-list">
+      {entries.map((entry) => (
         <li className="patent-item" key={entry.title}>
-          <span className="entry-number">{String(index + 1).padStart(2, "0")}</span>
           <div className="patent-copy">
             <h2>{entry.title}</h2>
             <p>{entry.details}</p>
@@ -80,7 +68,7 @@ function PatentList({ entries }) {
           </span>
         </li>
       ))}
-    </ol>
+    </ul>
   );
 }
 

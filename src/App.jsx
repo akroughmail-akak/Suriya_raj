@@ -4,6 +4,15 @@ import { portfolioScripts } from "./portfolioScripts.js";
 
 export default function App() {
   useEffect(() => {
+    if (!window.location.hash) return;
+
+    const target = document.getElementById(
+      decodeURIComponent(window.location.hash.slice(1)),
+    );
+    target?.scrollIntoView();
+  }, []);
+
+  useEffect(() => {
     if (document.getElementById("source-portfolio-scripts")) return;
     const script = document.createElement("script");
     script.id = "source-portfolio-scripts";
